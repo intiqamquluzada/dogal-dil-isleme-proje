@@ -1,0 +1,5 @@
+veri/
+*.pkl
+benzer_dersler.csv
+__pycache__/
+.ipynb_checkpoints/

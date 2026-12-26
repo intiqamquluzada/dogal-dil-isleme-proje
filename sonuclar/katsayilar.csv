@@ -1,0 +1,8 @@
+sinif,ngram,o1,o2,o3,o4,o5,o6,o7
+Yok,thanks; i; right; heres; page; lets; i agree; me five,-1.6100733,-0.8204104,0.11311091,1.3855343,0.028416347,-0.61255383,-1.838548
+Birlikte tutma,two right; here right; right; isnt it; this okay; one right; do i; can i,-0.8034384,0.028545752,-0.19572271,1.1999602,-0.14673072,0.287593,-1.0121195
+İlişkilendirme,agree; agreed; why; did; comments; help; convinced; comment,-0.29751757,-0.5027604,-0.5166129,0.28226048,0.31630212,0.019334026,-0.4022911
+Tekrar etme,16; twentyfive; 26; twentyfour; thirtysix; 520; false; 246,0.81218225,-2.4815693,5.9170322,2.8959155,-0.5585306,0.15484558,2.0274293
+Yeniden ifade,it does; youre right; we; thinks; thats what; thats; lets; nope,2.8576694,3.0151649,-2.4379468,-3.853083,-0.3227636,-0.18229975,2.7182367
+Doğruluk,whats; how; what does; what did; what is; what would; what are; what,-0.45103607,-0.19489512,-1.343318,0.59413373,0.52256966,-0.52284443,-0.7530628
+Gerekçe,why; reason; and why; how come; how do; why did; why does; because,-0.5027625,0.96043414,-1.5328388,-2.5046055,0.16128263,0.85623044,-0.6553176
